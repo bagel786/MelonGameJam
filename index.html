@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MatchaNearMe - Find Best Matcha</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for premium typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <!-- Main Container -->
+    <div class="app-container">
+        
+        <!-- Header -->
+        <header>
+            <div class="logo">
+                <i class="fa-solid fa-leaf"></i> MatchaNearMe
+            </div>
+            <nav>
+                <a href="#" class="nav-link">Log In</a>
+                <a href="#" class="nav-link btn-primary">Sign Up</a>
+            </nav>
+        </header>
+
+        <!-- Hero Section -->
+        <main>
+            <div class="hero">
+                <h1>Find the perfect <span class="highlight">Matcha</span></h1>
+                <p class="subtitle">Curated cafés, ratings, and real-time availability near you.</p>
+
+                <!-- Search Container -->
+                <div class="search-box">
+                    <div class="input-group">
+                        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                        <input type="text" id="searchInput" placeholder="Enter your city or zip code...">
+                    </div>
+                    <button id="searchBtn">Search</button>
+                </div>
+
+                <!-- Location Button -->
+                <button id="locationBtn" class="location-btn">
+                    <i class="fa-solid fa-location-crosshairs"></i> Use my current location
+                </button>
+            </div>
+
+            <!-- Features / Fake Content to make it look real -->
+            <div class="features">
+                <div class="feature-card">
+                    <div class="icon-bg"><i class="fa-solid fa-star"></i></div>
+                    <h3>Top Rated</h3>
+                    <p>Only the best ceremonial grade matcha.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-bg"><i class="fa-solid fa-mug-hot"></i></div>
+                    <h3>Live Status</h3>
+                    <p>See current wait times and seating.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-bg"><i class="fa-solid fa-heart"></i></div>
+                    <h3>Community</h3>
+                    <p>Join thousands of matcha lovers.</p>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <p>&copy; 2024 MatchaNearMe Inc. <a href="#">Privacy</a> &bullet; <a href="#">Terms</a></p>
+        </footer>
+
+    </div>
+
+    <!-- Loading Overlay (Hidden by default) -->
+    <div id="loadingOverlay" class="overlay hidden">
+        <div class="spinner-container">
+            <div class="spinner"></div>
+            <p class="loading-text">Searching nearest cafés...</p>
+        </div>
+    </div>
+
+    <!-- Error Modal (Hidden by default) -->
+    <div id="errorModal" class="overlay hidden">
+        <div class="modal">
+            <div class="modal-icon">
+                <i class="fa-solid fa-server"></i>
+            </div>
+            <h2>Server Busy</h2>
+            <p>Sorry — too many people are using the server right now. Please try again later.</p>
+            <button id="closeModalBtn">Try Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
